@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Siakad</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background: #007BFF;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    /* Layout utama */
+    .container {
+      display: flex;
+      flex: 1;
+    }
+
+    /* Sidebar Menu */
+    nav {
+      width: 220px;
+      background: #f0f0f0;
+      padding: 20px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin-bottom: 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #007BFF;
+    }
+
+    /* Form tambah menu */
+    .form-box {
+      margin-top: 20px;
+      padding: 10px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .form-box h3 {
+      margin-top: 0;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .form-box label {
+      font-size: 14px;
+      display: block;
+      margin-top: 8px;
+    }
+
+    .form-box input, 
+    .form-box textarea {
+      width: 100%;
+      padding: 5px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .form-box button {
+      margin-top: 10px;
+      width: 100%;
+      padding: 8px;
+      background: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .form-box button:hover {
+      background: #0056b3;
+    }
+
+    /* Konten */
+    main {
+      flex: 1;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    #menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .menu-item {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .menu-item:hover {
+      background: #f0f0f0;
+      transform: scale(1.05);
+    }
+
+    .menu-title {
+      font-size: 18px;
+      margin: 10px 0;
+      color: #222;
+    }
+
+    .menu-price {
+      font-weight: bold;
+      color: #007BFF;
+    }
+
+    /* Detail menu */
+    #detail {
+      margin-top: 30px;
+      padding: 15px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      display: none;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>SIAKAD</h1>
+    <p>Selamat datang di website resmi Siakad</p>
+  </header>
+
+  <!-- Layout utama -->
+  <div class="container">
+    <!-- Sidebar Menu -->
+    <nav>
+      <ul>
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Daftar Semester</a></li>
+        <li><a href="#">Biodata</a></li>
+        <li><a href="#">Kontak</a></li>
+      </ul>
+
+      <!-- Form tambah menu -->
+      <div class="form-box">
+        <h3>Tambah Semester</h3>
+        <label for="title">Nama Semester:</label>
+        <input type="text" id="title" placeholder="contoh: Semester 1">
+
+        <label for="desc">Deskripsi:</label>
+        <textarea id="desc" rows="2" placeholder="contoh: Semester Genap 2025"></textarea>
+
+        <label for="price">Jumlah SKS yang diambil</label>
+        <input type="text" id="price" placeholder="contoh : 24 SKS">
+
+        <button id="addMenu">Tambah</button>
+      </div>
+    </nav>
+
+    <!-- Konten utama -->
+    <main>
+      <h2>Daftar Semester</h2>
+      <div id="menu-container"></div>
+
+      <div id="detail">
+        <h2 id="detail-title"></h2>
+        <p id="detail-desc"></p>
+        <p><strong id="detail-price"></strong></p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Restoran Lezat | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Data awal menu
+    const menus = [
+      { title: "Semester 1", desc: "Semester Ganjil, Mahasiswa Baru masih di paketkan oleh Akademik", price: "21 SKS" },
+      { title: "Semester 2", desc: "Semester Genap, Mahasiswa Baru masih di paketkan oleh Akademik", price: "21 SKS" },
+      { title: "Semester 3", desc: "Semester Ganjil, Mahasiswa", price: "24 SKS" },
+      { title: "Semester 4", desc: "Semester Genap, Mahasiswa", price: "24 SKS" },
+      { title: "Semester 5", desc: "Semester Ganjil, Mahasiswa", price: "24 SKS" }
+    ];
+
+    const menuContainer = document.getElementById("menu-container");
+    const detailBox = document.getElementById("detail");
+    const detailTitle = document.getElementById("detail-title");
+    const detailDesc = document.getElementById("detail-desc");
+    const detailPrice = document.getElementById("detail-price");
+
+    // Fungsi render menu
+    function renderMenu(menu) {
+      const item = document.createElement("div");
+      item.className = "menu-item";
+
+      const title = document.createElement("div");
+      title.className = "menu-title";
+      title.textContent = menu.title;
+
+      const price = document.createElement("div");
+      price.className = "menu-price";
+      price.textContent = menu.price;
+
+      item.appendChild(title);
+      item.appendChild(price);
+
+      // Event klik untuk detail
+      item.addEventListener("click", () => {
+        detailTitle.textContent = menu.title;
+        detailDesc.textContent = menu.desc;
+        detailPrice.textContent = menu.price;
+        detailBox.style.display = "block";
+        detailBox.scrollIntoView({ behavior: "smooth" });
+      });
+
+      menuContainer.appendChild(item);
+    }
+
+    // Render menu awal
+    menus.forEach(renderMenu);
+
+    // Event tambah menu baru
+    document.getElementById("addMenu").addEventListener("click", () => {
+      const title = document.getElementById("title").value.trim();
+      const desc = document.getElementById("desc").value.trim();
+      const price = document.getElementById("price").value.trim();
+
+      if (title && desc && price) {
+        const newMenu = { title, desc, price };
+        renderMenu(newMenu);
+
+        // Reset form
+        document.getElementById("title").value = "";
+        document.getElementById("desc").value = "";
+        document.getElementById("price").value = "";
+      } else {
+        alert("Harap isi semua field menu!");
+      }
+    });
+  </script>
+</body>
+</html>

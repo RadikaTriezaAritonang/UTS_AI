@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Data Diri dan Minat</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #eef2f5; 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .form-container {
+      background: #ffffff;
+      padding: 25px 40px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      width: 420px;
+    }
+
+    .form-container h2 {
+      margin-bottom: 20px;
+      color: #2c3e50;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #555;
+    }
+
+    input[type="text"], textarea, select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .options {
+      display: flex;
+      gap: 15px;
+      margin-top: 5px;
+    }
+
+    input[type="radio"], input[type="checkbox"] {
+      margin-right: 6px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #75c1f0;
+      border: none;
+      border-radius: 6px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #2b96d8;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Form Pendaftaran Data Diri dan Minat</h2>
+    <form>
+      <div class="form-group">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama" placeholder="Contoh : Ahmad Sahroni">
+      </div>
+
+      <div class="form-group">
+        <label for="alamat">Alamat Asal</label>
+        <input type="text" id="alamat" name="alamat" placeholder="Contoh : Putusibau">
+      </div>
+
+      <div class="form-group">
+        <label for="email">Alamat Email</label>
+        <input type="text" id="email" name="email" placeholder="Contoh : ahmad@email.com">
+      </div>
+
+      <div class="form-group">
+        <label>Jenis Kelamin</label>
+        <div class="options">
+          <label><input type="radio" name="gender" value="pria"> Pria</label>
+          <label><input type="radio" name="gender" value="wanita"> Wanita</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Minat</label>
+        <div class="options">
+          <label><input type="checkbox" name="Minat" value="membaca"> Design UI/UX</label>
+          <label><input type="checkbox" name="Minat" value="olahraga"> Back-End</label>
+          <label><input type="checkbox" name="Minat" value="musik"> Front-End</label>
+          <label><input type="checkbox" name="Minat" value="data_analyst"> Data Analyst</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="jurusan">Pilih Jurusan</label>
+        <select id="jurusan" name="jurusan">
+          <option value="">-- Pilih --</option>
+          <option value="informatika">Informatika</option>
+          <option value="sistem_informasi">Sistem Informasi</option>
+          <option value="rekayasa_sistem_komputer">Rekayasa Sistem Komputer</option>
+        </select>
+      </div>
+
+      <button type="submit">Daftar</button>
+    </form>
+  </div>
+</body>
+</html>

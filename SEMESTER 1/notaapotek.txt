@@ -1,0 +1,12 @@
+		                                          ==================================
+		                                                   APOTEK SEMPURNA
+		                                          ==================================
+
+Daftar Pesanan:
+1. ADONA AMPUL 50ML - Rp 50000
+2. ACNOL LOTION - Rp 4500
+3. ACTIFED SIRUP 120ML - Rp 8000
+
+Total Pembelian: Rp 62500
+Diskon: 10%
+Total Setelah Diskon: Rp 56250.0

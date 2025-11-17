@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata - Dasbor Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">UNIVERSITAS ARITONANG</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="berita.html">Timeline & Berita</a></li>
+                    <li><a href="semester.html">Daftar Semester</a></li>
+                    <li><a href="biodata.html" class="active">Biodata</a></li>
+                </ul>
+            </nav>
+            <div class="user-profile">
+                <div class="user-info">
+                    <strong>Radika Trieza Aritonang</strong>
+                    <br>
+                    <small>Mahasiswa</small>
+                </div>
+                <div class="avatar">RA</div>
+            </div>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2 class="card-title">Biodata Mahasiswa</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="nama">Nama</label>
+                        <input type="text" id="nama" value="Radika Trieza Aritonang" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="nim">NIM</label>
+                        <input type="text" id="nim" value="H12345678" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="fakultas">Fakultas</label>
+                        <input type="text" id="fakultas" value="Teknik" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="prodi">Program Studi</label>
+                        <input type="text" id="prodi" value="Sistem Informasi" readonly>
+                    </div>
+                    <button type="button" class="btn">Ubah Data</button>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasbor Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">UNIVERSITAS ARITONANG</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Beranda</a></li>
+                    <li><a href="berita.html">Timeline & Berita</a></li>
+                    <li><a href="semester.html">Daftar Semester</a></li>
+                    <li><a href="biodata.html">Biodata</a></li>
+                </ul>
+            </nav>
+            <div class="user-profile">
+                <div class="user-info">
+                    <strong>Radika Trieza Aritonang</strong>
+                    <br>
+                    <small>Mahasiswa</small>
+                </div>
+                <div class="avatar">RA</div>
+            </div>
+        </header>
+
+        <main>
+            <div class="dashboard-grid">
+                <aside class="left-sidebar">
+                    <div class="card">
+                        <h3 class="card-title">Jadwal Minggu Ini</h3>
+                        <div class="day-selector">
+                            <div class="day"><span class="day-name">Sen</span><div class="date">29</div></div>
+                            <div class="day active"><span class="day-name">Sel</span><div class="date">30</div></div>
+                            <div class="day"><span class="day-name">Rab</span><div class="date">01</div></div>
+                            <div class="day"><span class="day-name">Kam</span><div class="date">02</div></div>
+                            <div class="day"><span class="day-name">Jum</span><div class="date">03</div></div>
+                        </div>
+
+                        <div class="schedule-item uts">
+                            <span class="tag berlangsung">Berlangsung</span>
+                            <span class="tag uts">UTS</span>
+                            <h4>Praktikum Pemrograman Web Dasar (A)</h4>
+                            <p>10.20 - 12.59 • Offline - LAB KOM A</p>
+                        </div>
+                        <div class="schedule-item">
+                             <span class="tag uts">UTS</span>
+                            <h4>Manajemen Proyek SI (B)</h4>
+                            <p>13.30 - 15.10 • Offline - H2.10</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3 class="card-title">Perlu Dikerjakan (0)</h3>
+                    </div>
+                </aside>
+
+                <section class="main-content">
+                    <div class="card">
+                        <h3 class="card-title">Grafik Perkembangan IPK</h3>
+                        <canvas id="chartIPK"></canvas>
+                    </div>
+
+                    <div class="kelas-header">
+                        <h2>Kelas Akademik</h2>
+                        <button class="btn">Perbarui Data Kehadiran</button>
+                    </div>
+                    <div class="search-bar">
+                        <input type="text" placeholder="Cari berdasarkan mata kuliah, kode kelas, atau nama dosen">
+                    </div>
+                    <div class="course-grid">
+                        <div class="course-card">
+                            <div class="content">
+                                <h3>Kewarganegaraan (A)</h3>
+                                <p>Sistem Informasi</p>
+                                <p><small>Dr. Ir. H.FERA BUDIARSYAH ARIEF, M.S,IPM.ASEAN Eng. dan 1 lainnya</small></p>
+                                <div class="progress-bar"><div style="width: 43%;"></div></div>
+                                <p><small>Kehadiran: 7 dari 16 sesi</small></p>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <div class="content">
+                                <h3>Praktikum Pemrograman Web Dasar (A)</h3>
+                                <p>Sistem Informasi</p>
+                                <p><small>Ferdy Febryanto, S.Kom, M.Kom</small></p>
+                                <div class="progress-bar"><div style="width: 43%;"></div></div>
+                                <p><small>Kehadiran: 7 dari 16 sesi</small></p>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <div class="content">
+                                <h3>Pemrograman Web Dasar (A)</h3>
+                                <p>Sistem Informasi</p>
+                                <p><small>Ferdy Febriyanto, S.Kom, M.Kom</small></p>
+                                <div class="progress-bar"><div style="width: 80%;"></div></div>
+                                <p><small>Kehadiran: 13 dari 16 sesi</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

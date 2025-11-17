@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran Lengkap</title>
+</head>
+<body>
+
+    <h1>Formulir Pendaftaran Acara</h1>
+    <p>Silakan isi formulir di bawah ini untuk mendaftar acara.</p>
+    
+    <hr>
+
+    <form action="#" method="post">
+        
+        <h2>Informasi Pribadi</h2>
+        <label for="nama_lengkap">Nama Lengkap:</label><br>
+        <input type="text" id="nama_lengkap" name="nama_lengkap" placeholder="Masukkan nama lengkap Anda" required><br><br>
+        
+        <label for="email">Alamat Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="contoh@email.com" required><br><br>
+
+        <label for="password">Kata Sandi:</label><br>
+        <input type="password" id="password" name="password" placeholder="Masukkan kata sandi" required><br><br>
+
+        <label for="tanggal_lahir">Tanggal Lahir:</label><br>
+        <input type="date" id="tanggal_lahir" name="tanggal_lahir"><br><br>
+        
+        <p>Jenis Kelamin:</p>
+        <input type="radio" id="laki_laki" name="jenis_kelamin" value="laki-laki">
+        <label for="laki_laki">Laki-laki</label><br>
+        <input type="radio" id="perempuan" name="jenis_kelamin" value="perempuan">
+        <label for="perempuan">Perempuan</label><br><br>
+
+        <h2>Pilihan Acara</h2>
+        <p>Pilih sesi acara yang ingin Anda ikuti:</p>
+        <select id="sesi" name="sesi">
+            <option value="">-- Pilih Sesi --</option>
+            <option value="sesi_pagi">Sesi Pagi (09:00 - 12:00)</option>
+            <option value="sesi_siang">Sesi Siang (13:00 - 16:00)</option>
+            <option value="sesi_malam">Sesi Malam (19:00 - 22:00)</option>
+        </select><br><br>
+
+        <p>Pilih topik yang Anda minati (bisa lebih dari satu):</p>
+        <input type="checkbox" id="web_dev" name="minat[]" value="web_dev">
+        <label for="web_dev">Pengembangan Web</label><br>
+        <input type="checkbox" id="data_science" name="minat[]" value="data_science">
+        <label for="data_science">Ilmu Data</label><br>
+        <input type="checkbox" id="ui_ux" name="minat[]" value="ui_ux">
+        <label for="ui_ux">Desain UI/UX</label><br><br>
+
+        <h2>Upload File</h2>
+        <label for="cv_file">Unggah CV atau Portofolio Anda:</label><br>
+        <input type="file" id="cv_file" name="cv_file"><br><br>
+
+        <h2>Komentar Tambahan</h2>
+        <label for="komentar">Tulis komentar atau pertanyaan Anda:</label><br>
+        <textarea id="komentar" name="komentar" rows="5" cols="50" placeholder="Tulis di sini..."></textarea><br><br>
+
+        <input type="submit" value="Daftar Sekarang">
+        <input type="reset" value="Reset Formulir">
+    </form>
+
+</body>
+</html>

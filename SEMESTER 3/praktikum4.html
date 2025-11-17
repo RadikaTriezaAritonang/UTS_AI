@@ -1,0 +1,60 @@
+<html>
+    <body bgcolor="white">
+    </body>
+    <script>
+        document.writeln("<PRE>");
+            document.write("<B><font size=5>");
+                document.writeln("SELAMAT DATANG DI JAVASCRIPT");
+                document.write("</B></font>");
+                document.write("<I>");
+                    document.writeln("Program ini merupakan contoh text!");
+                    document.write("</I>");
+        
+    </script>
+    </body>
+</html>
+
+<html>
+    <body>
+        <p><script>
+            document.writeln("<PRE>");
+                document.write("<H1>Oprasi Aritmatika></H1>");
+                var A = "100";
+                var B = "200";
+                var C = 300;
+                var D = 400;
+                var E = A + B;
+                document.writeln('"100" + "200" = ' + E);
+                E = B + C;
+                document.writeln('"200" + 300 = ' + E);
+                E = C + D;
+                document.writeln('300 + 400 = ' + E);
+                document.write("</PRE>");
+        </script></p>
+    </body>
+</html>
+
+<html>
+<head></head>
+<body><script>
+    function jumlah () {
+        var bil1 = parseFloat(document.ffrom.bilangan1.value);
+        if (isNaN(bil1)) bil1 = 0.0;
+        var bil2 = parseFloat(document.ffrom.bilangan2.value);
+        if (isNaN(bil2)) bil2 = 0.0;
+        var hasil = bil1 + bil2;
+        alert ("Hasil Penjumlahan = " + hasil);
+    }
+</script></p>
+<form name = "ffrom">
+    <h1><BR>Memasukkan Data Lewat Keyboard</h1>
+        <PRE>
+    Bilangan 1 : <input type="text" name="bilangan1" size="11" value="0"><br>
+    Bilangan 2 : <input type="text" name="bilangan2" size="11" value="0"><br>
+    </PRE>
+    <p></p>
+    <input type="button" value="Jumlahkan" onclick="jumlah()">
+    <input type="reset" value="ulang">
+</form>
+</body>
+</html>

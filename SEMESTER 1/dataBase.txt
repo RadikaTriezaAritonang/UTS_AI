@@ -1,0 +1,8 @@
+
+Nama Karyawan : R
+Umur Karyawan : 4
+Gaji Pokok Karyawan : 4
+
+Nama Karyawan : T
+Umur Karyawan : 4
+Gaji Pokok Karyawan : 4
