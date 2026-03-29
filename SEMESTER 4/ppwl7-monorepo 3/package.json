@@ -1,0 +1,7 @@
+{
+  "dependencies": {},
+  "devDependencies": {
+    "tsdown": "^0.21.7"
+  }
+}
+
